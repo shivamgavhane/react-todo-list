@@ -13,3 +13,10 @@ React, JavaScript, CSS
 
 ## Author
 Shivam Gahane
+
+
+## ⚙️ Setup & Usage
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/shivamgavhane/react-todo-list.git
